@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Maximilian Graf</title><link>https://grafmaxi.github.io/maximilian-graf/</link><description>Recent content on Maximilian Graf</description><generator>Hugo</generator><language>en-us</language><atom:link href="https://grafmaxi.github.io/maximilian-graf/index.xml" rel="self" type="application/rss+xml"/><item><title>Contact</title><link>https://grafmaxi.github.io/maximilian-graf/contact/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://grafmaxi.github.io/maximilian-graf/contact/</guid><description>&lt;p>You can reach me via email:&lt;br>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Maximilian Graf</title><link>https://grafmaxi.github.io/maximilian-graf/</link><description>Recent content on Maximilian Graf</description><generator>Hugo -- 0.147.9</generator><language>en-us</language><atom:link href="https://grafmaxi.github.io/maximilian-graf/index.xml" rel="self" type="application/rss+xml"/><item><title>Contact</title><link>https://grafmaxi.github.io/maximilian-graf/contact/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://grafmaxi.github.io/maximilian-graf/contact/</guid><description>&lt;p>You can reach me via email:&lt;br>
 maximilian [minus] graf [at] mailbox [dot] org&lt;/p>
 &lt;p>Office:&lt;br>
 Department of Statistics&lt;br>
@@ -19,33 +19,33 @@ United Kingdom&lt;/p>
 &lt;h3 id="controller">Controller&lt;/h3>
 &lt;p>The controller responsible for processing personal data on this website within the meaning of the General Data Protection Regulation (GDPR) is Maximilian Graf (contact details above).&lt;/p></description></item><item><title>Research</title><link>https://grafmaxi.github.io/maximilian-graf/research/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://grafmaxi.github.io/maximilian-graf/research/</guid><description>&lt;p>Publications and preprints, newest first. See also my &lt;a href="https://scholar.google.com/citations?user=3EE8aeoAAAAJ">Google Scholar&lt;/a> profile.&lt;/p>
 &lt;div class="pubs">
- &lt;h2 class="pub-year" id="year-2026">2026&lt;/h2>
- &lt;article class="pub">
- &lt;div class="pub-body">
- &lt;p class="pub-title">Optimal level set estimation for non-parametric tournament and crowdsourcing problems&lt;/p>
- &lt;p class="pub-authors">&lt;span class="pub-me">Maximilian Graf&lt;/span>, Alexandra Carpentier, Nicolas Verzelen&lt;/p>
- &lt;p class="pub-venue">Bernoulli, 32(3)&lt;/p>
- &lt;p class="pub-links">
- &lt;a class="pub-link" href="https://projecteuclid.org/journals/bernoulli/volume-32/issue-3/Optimal-level-set-estimation-for-non-parametric-tournament-and-crowdsourcing/10.3150/25-BEJ1960.short" target="_blank" rel="noopener">Paper&lt;/a>
- &lt;a class="pub-link" href="https://grafmaxi.github.io/maximilian-graf/files/slides_ranking.pdf" target="_blank" rel="noopener">Slides&lt;/a>
- &lt;a class="pub-link" href="https://grafmaxi.github.io/maximilian-graf/files/poster_ranking.pdf" target="_blank" rel="noopener">Poster&lt;/a>
- &lt;/p>
- &lt;/div>
- &lt;/article>
- &lt;article class="pub">
- &lt;div class="pub-body">
- &lt;p class="pub-title">The Sample Complexity of Multiple Change Point Identification under Bandit Feedback&lt;/p>
- &lt;p class="pub-authors">&lt;span class="pub-me">Maximilian Graf&lt;/span>, Victor Thuot&lt;/p>
- &lt;p class="pub-venue">Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)&lt;/p>
- &lt;p class="pub-links">
- &lt;a class="pub-link" href="https://arxiv.org/abs/2605.13252" target="_blank" rel="noopener">Paper&lt;/a>
- &lt;a class="pub-link" href="https://grafmaxi.github.io/maximilian-graf/files/slides_changepoint.pdf" target="_blank" rel="noopener">Slides&lt;/a>
- &lt;/p>
- &lt;/div>
- &lt;/article>
- &lt;h2 class="pub-year" id="year-2025">2025&lt;/h2>
- &lt;article class="pub">
- &lt;div class="pub-body">
- &lt;p class="pub-title">Clustering Items through Bandit Feedback: Finding the Right Feature out of Many&lt;/p>
- &lt;p class="pub-authors">&lt;span class="pub-me">Maximilian Graf&lt;/span>, Victor Thuot, Nicolas Verzelen&lt;/p>
- &lt;p class="pub-venue">Forty-second International Conference on Machine Learning (ICML 2025)&lt;/p></description></item></channel></rss>
+&lt;h2 class="pub-year" id="year-2026">2026&lt;/h2>
+&lt;article class="pub">
+&lt;div class="pub-body">
+&lt;p class="pub-title">Optimal level set estimation for non-parametric tournament and crowdsourcing problems&lt;/p>
+&lt;p class="pub-authors">&lt;span class="pub-me">Maximilian Graf&lt;/span>, Alexandra Carpentier, Nicolas Verzelen&lt;/p>
+&lt;p class="pub-venue">Bernoulli, 32(3)&lt;/p>
+&lt;p class="pub-links">
+&lt;a class="pub-link" href="https://projecteuclid.org/journals/bernoulli/volume-32/issue-3/Optimal-level-set-estimation-for-non-parametric-tournament-and-crowdsourcing/10.3150/25-BEJ1960.short" target="_blank" rel="noopener">Paper&lt;/a>
+&lt;a class="pub-link" href="https://grafmaxi.github.io/maximilian-graf/files/slides_ranking.pdf" target="_blank" rel="noopener">Slides&lt;/a>
+&lt;a class="pub-link" href="https://grafmaxi.github.io/maximilian-graf/files/poster_ranking.pdf" target="_blank" rel="noopener">Poster&lt;/a>
+&lt;/p>
+&lt;/div>
+&lt;/article>
+&lt;article class="pub">
+&lt;div class="pub-body">
+&lt;p class="pub-title">The Sample Complexity of Multiple Change Point Identification under Bandit Feedback&lt;/p>
+&lt;p class="pub-authors">&lt;span class="pub-me">Maximilian Graf&lt;/span>, Victor Thuot&lt;/p>
+&lt;p class="pub-venue">Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)&lt;/p>
+&lt;p class="pub-links">
+&lt;a class="pub-link" href="https://arxiv.org/abs/2605.13252" target="_blank" rel="noopener">Paper&lt;/a>
+&lt;a class="pub-link" href="https://grafmaxi.github.io/maximilian-graf/files/slides_changepoint.pdf" target="_blank" rel="noopener">Slides&lt;/a>
+&lt;/p>
+&lt;/div>
+&lt;/article>
+&lt;h2 class="pub-year" id="year-2025">2025&lt;/h2>
+&lt;article class="pub">
+&lt;div class="pub-body">
+&lt;p class="pub-title">Clustering Items through Bandit Feedback: Finding the Right Feature out of Many&lt;/p>
+&lt;p class="pub-authors">&lt;span class="pub-me">Maximilian Graf&lt;/span>, Victor Thuot, Nicolas Verzelen&lt;/p>
+&lt;p class="pub-venue">Forty-second International Conference on Machine Learning (ICML 2025)&lt;/p></description></item></channel></rss>
