@@ -4,41 +4,51 @@ title = 'Maximilian Graf'
 theme = "PaperMod"
 
 [params]
-  defaultTheme = "auto"
-  disableThemeToggle = true
+  author = "Maximilian Graf"
+  description = "Maximilian Graf – Research Fellow in the Department of Statistics at the University of Warwick, working on mathematical statistics and the theory of machine learning."
+  defaultTheme = "auto"         # follow the visitor's device setting
+  disableThemeToggle = false    # light/dark switch next to the site title
+  hideMeta = true   # no author/date line under page titles
+  newsVisible = 3   # news items shown on the homepage; older ones are collapsed (data/news.yaml)
 
+  # Homepage (custom layout in layouts/partials/index_profile.html)
   [params.profileMode]
     enabled = true
-    subtitle = "Universität Potsdam"
-    imageUrl = "images/profile.png"
-    imageTitle = "Portrait of Max"
-    imageWidth = 160
-    imageHeight = 160
+    imageUrl = "images/profile.png"   # lives in assets/images/
+    imageTitle = "Portrait of Maximilian Graf"
+    affiliation = ["Research Fellow", "Department of Statistics", "University of Warwick"]
 
+  [[params.socialIcons]]
+    name = "linkedin"
+    title = "LinkedIn"
+    url = "https://www.linkedin.com/in/grafmaxi/"
 
-[[params.profileMode.buttons]]
-name = "About Me"
-url = "about/"
+  [[params.socialIcons]]
+    name = "orcid"
+    title = "ORCID"
+    url = "https://orcid.org/0009-0007-7705-4321"
 
-[[params.profileMode.buttons]]
-name = "Research"
-url = "research/"
+  [[params.socialIcons]]
+    name = "googlescholar"
+    title = "Google Scholar"
+    url = "https://scholar.google.com/citations?user=3EE8aeoAAAAJ"
 
-[[params.profileMode.buttons]]
-name = "Contact"
-url = "contact/"
+  [[params.socialIcons]]
+    name = "github"
+    title = "GitHub"
+    url = "https://github.com/grafmaxi"
+
+  [[params.socialIcons]]
+    name = "email"
+    title = "Contact"
+    url = "contact/"
 
 [[menu.main]]
-name = "About Me"
-url = "about/"
+name = "Research"
+url = "research/"
 weight = 1
 
 [[menu.main]]
-name = "Research"
-url = "research/"
-weight = 2
-
-[[menu.main]]
 name = "Contact"
 url = "contact/"
-weight = 3
+weight = 2

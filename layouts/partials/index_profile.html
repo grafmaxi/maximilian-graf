@@ -1,0 +1,63 @@
+{{- /* Homepage: overrides PaperMod's centred profile with an academic layout. */ -}}
+{{- $p := site.Params.profileMode -}}
+<div class="home">
+  <section class="home-intro">
+    {{- with resources.Get $p.imageUrl }}
+    {{- $img := .Fill "400x400 Center webp q85" }}
+    <img class="home-photo" src="{{ $img.RelPermalink }}" width="168" height="168"
+      alt="{{ $p.imageTitle | default site.Title }}" draggable="false">
+    {{- end }}
+    <div class="home-headline">
+      <h1>{{ site.Title }}</h1>
+      <p class="home-role">
+        {{- range $i, $line := $p.affiliation }}{{ if $i }}<br>{{ end }}{{ $line | markdownify }}{{ end -}}
+      </p>
+      <nav class="home-social" aria-label="Profiles">
+        {{- range site.Params.socialIcons }}
+        {{- $external := strings.HasPrefix .url "http" }}
+        <a href="{{ if $external }}{{ .url }}{{ else }}{{ relURL .url }}{{ end }}"
+          {{- if $external }} target="_blank" rel="noopener noreferrer me"{{ end }}
+          title="{{ .title }}" aria-label="{{ .title }}">
+          {{- partial "svg.html" . -}}
+        </a>
+        {{- end }}
+      </nav>
+    </div>
+  </section>
+
+  {{- with .Content }}
+  <section class="home-bio post-content">
+    {{ . }}
+  </section>
+  {{- end }}
+
+  {{- with site.Data.news }}
+  <section class="home-section home-news">
+    <h2>News</h2>
+    {{- $news := sort . "date" "desc" }}
+    {{- $visible := site.Params.newsVisible | default 3 }}
+    <ul class="news">
+      {{- range first $visible $news }}{{ partial "news-item.html" . }}{{ end }}
+    </ul>
+    {{- with after $visible $news }}
+    <details class="news-more">
+      <summary>
+        <span class="when-closed">Show older news ({{ len . }})</span>
+        <span class="when-open">Hide older news</span>
+      </summary>
+      <ul class="news">
+        {{- range . }}{{ partial "news-item.html" . }}{{ end }}
+      </ul>
+    </details>
+    {{- end }}
+  </section>
+  {{- end }}
+
+  {{- if where site.Data.publications "selected" true }}
+  <section class="home-section home-pubs">
+    <h2>Selected publications</h2>
+    {{ partial "publications.html" (dict "compact" true) }}
+    <a class="home-more" href="{{ "research/" | relURL }}">All publications, slides and posters →</a>
+  </section>
+  {{- end }}
+</div>

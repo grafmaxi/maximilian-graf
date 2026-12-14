@@ -1,0 +1,21 @@
+# News on the homepage, any order (sorted by date, newest first).
+# `date` is YYYY-MM-DD and shown as "Mon YYYY". `text` may use Markdown (links, *italics*).
+# The newest `newsVisible` entries (hugo.toml) are shown; the rest sit behind "Show older news".
+
+- date: "2026-12-13"
+  text: Talk at CMStatistics 2026 at HTW Berlin on adaptive change point localization under bandit feedback.
+
+- date: "2026-12-08"
+  text: Defended my PhD thesis *Learning Latent Structure from Batch and Sequential Data* at the University of Potsdam.
+
+- date: "2026-10-01"
+  text: Joined the Department of Statistics at the University of Warwick as a Research Fellow, working with Tom Berrett.
+
+- date: "2026-09-25"
+  text: Our paper with Victor Thuot on multiple change point identification under bandit feedback was accepted at NeurIPS 2026.
+
+- date: "2026-08-24"
+  text: Talk at the European Meeting of Statisticians (EMS 2026) in Lugano ([slides](files/slides_changepoint.pdf)).
+
+- date: "2026-07-01"
+  text: Talk at the Statistics Summer School at the University of Warwick.

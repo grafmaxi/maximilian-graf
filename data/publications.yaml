@@ -1,0 +1,43 @@
+# Publications, newest first.
+# - All entries appear on /research/, grouped by year.
+# - Entries with `selected: true` also appear on the homepage.
+# - `short` is the short venue label used on the homepage.
+# - Local files (slides, posters) live in static/files/ and are referenced as files/<name>.pdf
+
+- year: 2026
+  title: Optimal level set estimation for non-parametric tournament and crowdsourcing problems
+  authors: [Maximilian Graf, Alexandra Carpentier, Nicolas Verzelen]
+  venue: Bernoulli, 32(3)
+  short: Bernoulli 2026
+  selected: true
+  links:
+    - name: Paper
+      url: https://projecteuclid.org/journals/bernoulli/volume-32/issue-3/Optimal-level-set-estimation-for-non-parametric-tournament-and-crowdsourcing/10.3150/25-BEJ1960.short
+    - name: Slides
+      url: files/slides_ranking.pdf
+    - name: Poster
+      url: files/poster_ranking.pdf
+
+- year: 2026
+  title: The Sample Complexity of Multiple Change Point Identification under Bandit Feedback
+  authors: [Maximilian Graf, Victor Thuot]
+  venue: Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)
+  short: NeurIPS 2026
+  selected: true
+  links:
+    - name: Paper
+      url: https://arxiv.org/abs/2605.13252
+    - name: Slides
+      url: files/slides_changepoint.pdf
+
+- year: 2025
+  title: "Clustering Items through Bandit Feedback: Finding the Right Feature out of Many"
+  authors: [Maximilian Graf, Victor Thuot, Nicolas Verzelen]
+  venue: Forty-second International Conference on Machine Learning (ICML 2025)
+  short: ICML 2025
+  selected: true
+  links:
+    - name: Paper
+      url: https://openreview.net/pdf?id=99zsyZpUqp
+    - name: Poster
+      url: files/poster_banditclustering.pdf

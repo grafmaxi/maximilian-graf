@@ -1,0 +1,4 @@
+<li>
+  <time datetime="{{ .date }}">{{ (time.AsTime .date).Format "Jan 2006" }}</time>
+  <span>{{ .text | markdownify }}</span>
+</li>

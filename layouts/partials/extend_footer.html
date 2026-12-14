@@ -1,0 +1,30 @@
+{{- /*
+  Light/dark switch: PaperMod stores the visitor's choice permanently.
+  This keeps the device setting as the default:
+  - switching back to the device's own mode forgets the stored choice,
+  - without a stored choice, the page follows device changes live.
+*/ -}}
+{{- if not site.Params.disableThemeToggle }}
+<script>
+    (function () {
+        var toggle = document.getElementById("theme-toggle");
+        var device = window.matchMedia("(prefers-color-scheme: dark)");
+        if (!toggle) return;
+
+        toggle.addEventListener("click", function () {
+            // Runs after PaperMod's own click handler has stored the choice.
+            setTimeout(function () {
+                var deviceMode = device.matches ? "dark" : "light";
+                if (localStorage.getItem("pref-theme") === deviceMode) {
+                    localStorage.removeItem("pref-theme");
+                }
+            }, 0);
+        });
+
+        device.addEventListener("change", function (e) {
+            if (localStorage.getItem("pref-theme")) return;
+            document.body.classList.toggle("dark", e.matches);
+        });
+    })();
+</script>
+{{- end }}

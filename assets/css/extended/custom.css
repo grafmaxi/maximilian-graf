@@ -1,0 +1,335 @@
+/* Custom styles on top of PaperMod (loaded after the theme's CSS). */
+
+/* ---------- Colours ---------- */
+:root {
+    --accent: #6b3fa0;
+    --accent-soft: rgba(107, 63, 160, 0.08);
+    --accent-line: rgba(107, 63, 160, 0.35);
+}
+
+.dark {
+    --accent: #c9b3ea;
+    --accent-soft: rgba(201, 179, 234, 0.12);
+    --accent-line: rgba(201, 179, 234, 0.4);
+}
+
+/* The homepage is a "list" page; use the plain background instead of grey. */
+.list {
+    background: var(--theme);
+}
+
+/* ---------- Light/dark switch ---------- */
+button#theme-toggle {
+    color: var(--secondary);
+    transition: color 0.15s;
+}
+
+button#theme-toggle:hover {
+    color: var(--accent);
+}
+
+/* ---------- Text links ---------- */
+.post-content a {
+    color: var(--accent);
+    box-shadow: 0 1px 0 var(--accent-line);
+    transition: box-shadow 0.15s;
+}
+
+.post-content a:hover {
+    box-shadow: 0 2px 0 var(--accent);
+}
+
+/* ---------- Homepage ---------- */
+.home {
+    padding-top: 16px;
+}
+
+.home-intro {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    margin-bottom: 36px;
+}
+
+.home-photo {
+    width: 168px;
+    height: 168px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 0 4px var(--theme), 0 0 0 5px var(--border);
+}
+
+.home-headline h1 {
+    font-size: 2.25rem;
+    line-height: 1.15;
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.home-role {
+    color: var(--secondary);
+    font-size: 1.05rem;
+    line-height: 1.55;
+    margin-bottom: 14px;
+}
+
+.home-social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-left: -7px;
+}
+
+.home-social a {
+    display: inline-flex;
+    padding: 7px;
+    border-radius: 8px;
+    color: var(--secondary);
+    transition: color 0.15s, background 0.15s;
+}
+
+.home-social a:hover {
+    color: var(--accent);
+    background: var(--accent-soft);
+}
+
+.home-social svg {
+    width: 22px;
+    height: 22px;
+}
+
+.home-bio {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 44px;
+}
+
+.home-section {
+    margin-bottom: 44px;
+}
+
+.home-section h2 {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--secondary);
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+/* News: date left, text right (aligned with the publication list below). */
+.news {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.news li {
+    display: grid;
+    grid-template-columns: 112px 1fr;
+    gap: 16px;
+    margin-bottom: 14px;
+    font-size: 1rem;
+    line-height: 1.55;
+}
+
+.news time {
+    font-size: 0.85rem;
+    color: var(--secondary);
+    padding-top: 1px;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.news a {
+    color: var(--accent);
+    box-shadow: 0 1px 0 var(--accent-line);
+}
+
+.news a:hover {
+    box-shadow: 0 2px 0 var(--accent);
+}
+
+/* "Show older news" toggle */
+.news-more summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    list-style: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--accent);
+    margin-top: 2px;
+}
+
+.news-more summary::-webkit-details-marker {
+    display: none;
+}
+
+.news-more summary::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    margin-top: -3px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.2s;
+}
+
+.news-more[open] summary::after {
+    margin-top: 3px;
+    transform: rotate(-135deg);
+}
+
+.news-more summary:hover span {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.news-more[open] summary {
+    margin-bottom: 14px;
+}
+
+.news-more .when-open,
+.news-more[open] .when-closed {
+    display: none;
+}
+
+.news-more[open] .when-open {
+    display: inline;
+}
+
+.home-more {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--accent);
+}
+
+.home-more:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    .home-intro {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .home-social {
+        justify-content: center;
+        margin-left: 0;
+    }
+}
+
+/* ---------- Publication list ---------- */
+.pubs .pub {
+    margin-bottom: 26px;
+}
+
+.pubs .pub-year {
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--secondary);
+    margin: 44px 0 18px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.pubs .pub-year:first-child {
+    margin-top: 12px;
+}
+
+.pubs .pub-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--primary);
+    margin: 0 0 4px;
+}
+
+.pubs .pub-authors {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--content);
+    margin: 0 0 2px;
+}
+
+.pubs .pub-me {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.pubs .pub-venue {
+    font-size: 0.95rem;
+    font-style: italic;
+    color: var(--secondary);
+    margin: 0 0 10px;
+}
+
+.pubs .pub-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+}
+
+.pubs a.pub-link {
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.7;
+    padding: 1px 12px;
+    color: var(--accent);
+    border: 1px solid var(--accent-line);
+    border-radius: 999px;
+    box-shadow: none;
+    transition: background 0.15s, border-color 0.15s;
+}
+
+.pubs a.pub-link:hover {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    box-shadow: none;
+}
+
+/* Compact list on the homepage: venue label left, paper right. */
+.pubs-compact .pub {
+    display: grid;
+    grid-template-columns: 112px 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.pubs-compact .pub-badge {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--accent);
+    padding-top: 3px;
+    white-space: nowrap;
+}
+
+.pubs-compact .pub-title a {
+    color: var(--primary);
+    transition: color 0.15s;
+}
+
+.pubs-compact .pub-title a:hover {
+    color: var(--accent);
+}
+
+@media (max-width: 600px) {
+    .news li,
+    .pubs-compact .pub {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+}
