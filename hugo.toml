@@ -11,6 +11,14 @@ theme = "PaperMod"
   hideMeta = true   # no author/date line under page titles
   newsVisible = 3   # news items shown on the homepage; older ones are collapsed (data/news.yaml)
 
+  # Favicons in static/. Bump ?v= after changing them so browsers drop their cached icon.
+  [params.assets]
+    favicon = "favicon.ico?v=2"
+    favicon16x16 = "favicon-16x16.png?v=2"
+    favicon32x32 = "favicon-32x32.png?v=2"
+    apple_touch_icon = "apple-touch-icon.png?v=2"
+    safari_pinned_tab = "safari-pinned-tab.svg?v=2"
+
   # Homepage (custom layout in layouts/partials/index_profile.html)
   [params.profileMode]
     enabled = true
