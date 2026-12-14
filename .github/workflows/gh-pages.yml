@@ -16,6 +16,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v3
+        with:
+          submodules: true   # the PaperMod theme is a git submodule
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v2
@@ -24,7 +26,7 @@ jobs:
           extended: true
 
       - name: Build
-        run: hugo --minify --baseURL="https://grafmaxi.github.io/maximilian-graf/"
+        run: hugo --minify --cleanDestinationDir --baseURL="https://grafmaxi.github.io/maximilian-graf/"
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
